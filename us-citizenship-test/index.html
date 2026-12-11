@@ -1,0 +1,857 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>US Citizenship Test – Privacy policy</title>
+<meta name="description" content="Privacy policy of the Android app US Citizenship Test.">
+<style>
+:root { --bg: #F4F6FA; --surface: #FFFFFF; --fg: #141A26; --muted: #5A6273; --line: #D9DEE7; --brand: #1B3A6B; }
+@media (prefers-color-scheme: dark) { :root { --bg: #10141C; --surface: #171D28; --fg: #E8ECF3; --muted: #A3ACBC; --line: #2B3342; --brand: #A9C3F0; color-scheme: dark } }
+* { box-sizing: border-box }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 "Atkinson Hyperlegible", "Segoe UI", system-ui, -apple-system, sans-serif }
+main { max-width: 720px; margin: 0 auto; padding: 32px 16px 56px }
+nav { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 24px }
+nav button { border: 1px solid var(--line); background: var(--surface); color: var(--fg); border-radius: 999px; padding: 6px 12px; font: inherit; font-size: 14px; cursor: pointer }
+nav button[aria-pressed="true"] { background: var(--brand); border-color: var(--brand); color: var(--surface) }
+nav button:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px }
+h1 { font-size: 1.8rem; line-height: 1.2; margin: 0 0 4px }
+.date { color: var(--muted); margin: 0 0 24px }
+h2 { font-size: 1.15rem; margin: 28px 0 6px }
+p, li { margin: 0 0 10px }
+ul { padding-inline-start: 22px }
+a { color: var(--brand) }
+footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px }
+[dir="rtl"] body, [dir="rtl"] main { text-align: right }
+</style>
+</head>
+<body>
+<main>
+  <nav id="langs" aria-label="Langue / Language"></nav>
+  <article id="policy"></article>
+  <footer id="foot"></footer>
+</main>
+<script>
+// Each language: title, updated label, intro, sections [heading, paragraphs or list].
+// Facts are the same in every language; French is the reference text.
+const UPDATED = "2026-11-30";
+const T = {
+ "en": {
+  "name": "English",
+  "title": "Privacy policy",
+  "updated": "Updated on",
+  "intro": "This page explains what data the Android app “US Citizenship Test” (publisher: FDDev) uses, why, and what your choices are. The app is independent: it is not linked to any government body and issues no certificate.",
+  "s": [
+   [
+    "No account, no personal details requested",
+    [
+     "You do not need an account. The app never asks for your name, email address, phone number or identity document."
+    ]
+   ],
+   [
+    "Your progress stays on your phone",
+    [
+     "Your answers, scores and settings are stored only on your device. They are not sent to our servers. They are deleted when you uninstall the app or use “Reset” in Settings."
+    ]
+   ],
+   [
+    "Downloading the questions",
+    [
+     "On first launch, then about once a week, the app downloads the questions from our server (hosted by Supabase in the European Union). As with any internet connection, your IP address is processed. We only keep a hashed fingerprint of it for at most two hours, solely to prevent abuse. No other data is sent. Our host may keep the IP address for a few days in its technical security logs."
+    ]
+   ],
+   [
+    "Advertising (Google AdMob)",
+    [
+     "The app is free thanks to ads shown by Google AdMob. Google may use your device's advertising ID, your IP address and technical information to show ads, measure them and fight fraud.",
+     "In the European Economic Area, the UK and Switzerland, we ask for your consent on first launch (Google form). You can change your choice at any time in Settings > Ad privacy choices. Without consent, ads are not personalised.",
+     "Google's policy: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>"
+    ]
+   ],
+   [
+    "Statistics and crash reports (Firebase)",
+    [
+     "We use Firebase Analytics (usage statistics, such as screens opened, linked to a random installation ID) and Firebase Crashlytics (technical reports when the app crashes) to improve the app. This data contains neither your name nor your answers."
+    ]
+   ],
+   [
+    "What we do not do",
+    [
+     "We do not sell any data.",
+     "We have no access to your contacts, photos, files or location.",
+     "Read-aloud uses your phone's own text-to-speech engine, on the device."
+    ]
+   ],
+   [
+    "Children",
+    [
+     "The app is meant for adults preparing the US citizenship (naturalization civics test) exam. It is not directed at children under 13."
+    ]
+   ],
+   [
+    "Your rights",
+    [
+     "Under the GDPR you can ask to access, correct or erase data about you, and object to its processing. As we keep no personal data linked to your identity, most data is on your device, where you can delete it. For data processed by Google, use your Google account or device settings (Settings > Google > Ads). You may also contact the data protection authority of your country, for example FTC (<a href=\"https://www.ftc.gov\">www.ftc.gov</a>)."
+    ]
+   ],
+   [
+    "Contact",
+    [
+     "For any question, write to the developer email address shown on the app's Google Play page."
+    ]
+   ],
+   [
+    "Changes",
+    [
+     "We may update this page. The update date is shown at the top."
+    ]
+   ]
+  ]
+ },
+ "es": {
+  "name": "Español",
+  "title": "Política de privacidad",
+  "updated": "Actualizada el",
+  "intro": "Esta página explica qué datos utiliza la aplicación Android «US Citizenship Test» (editor: FDDev), para qué y qué opciones tiene usted. La aplicación es independiente: no está vinculada a ninguna administración y no expide ningún certificado.",
+  "s": [
+   [
+    "Sin cuenta ni datos personales",
+    [
+     "No necesita crear una cuenta. La aplicación no le pide nombre, correo electrónico, teléfono ni documento de identidad."
+    ]
+   ],
+   [
+    "Su progreso se queda en su teléfono",
+    [
+     "Sus respuestas, puntuaciones y ajustes se guardan solo en su dispositivo. No se envían a nuestros servidores. Se borran al desinstalar la aplicación o al usar «Restablecer» en Ajustes."
+    ]
+   ],
+   [
+    "Descarga de las preguntas",
+    [
+     "En el primer inicio y después aproximadamente una vez por semana, la aplicación descarga las preguntas desde nuestro servidor (alojado por Supabase en la Unión Europea). Como en cualquier conexión a internet, se trata su dirección IP. Solo conservamos una huella cifrada (hash) durante dos horas como máximo, únicamente para evitar abusos. No se envía ningún otro dato. Nuestro proveedor de alojamiento puede conservar la dirección IP unos días en sus registros técnicos de seguridad."
+    ]
+   ],
+   [
+    "Publicidad (Google AdMob)",
+    [
+     "La aplicación es gratuita gracias a los anuncios de Google AdMob. Google puede usar el identificador publicitario de su dispositivo, su dirección IP e información técnica para mostrar anuncios, medirlos y luchar contra el fraude.",
+     "En el Espacio Económico Europeo, el Reino Unido y Suiza le pedimos su consentimiento en el primer inicio (formulario de Google). Puede cambiar su elección en cualquier momento en Ajustes > Opciones de privacidad de anuncios. Sin consentimiento, los anuncios no son personalizados.",
+     "Política de Google: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>"
+    ]
+   ],
+   [
+    "Estadísticas e informes de errores (Firebase)",
+    [
+     "Usamos Firebase Analytics (estadísticas de uso, como las pantallas abiertas, vinculadas a un identificador aleatorio de la instalación) y Firebase Crashlytics (informes técnicos cuando la aplicación falla) para mejorarla. Estos datos no contienen su nombre ni sus respuestas."
+    ]
+   ],
+   [
+    "Lo que no hacemos",
+    [
+     "No vendemos ningún dato.",
+     "No accedemos a sus contactos, fotos, archivos ni a su ubicación.",
+     "La lectura en voz alta usa el motor de síntesis de voz de su teléfono, en el propio dispositivo."
+    ]
+   ],
+   [
+    "Menores",
+    [
+     "La aplicación está dirigida a adultos que preparan el examen US citizenship (naturalization civics test). No está destinada a menores de 13 años."
+    ]
+   ],
+   [
+    "Sus derechos",
+    [
+     "Según el RGPD, puede solicitar el acceso, la rectificación o la supresión de sus datos y oponerse a su tratamiento. Como no conservamos datos personales vinculados a su identidad, la mayoría de los datos están en su dispositivo, donde puede borrarlos. Para los datos tratados por Google, use los ajustes de su cuenta de Google o de su dispositivo (Ajustes > Google > Anuncios). También puede dirigirse a la autoridad de protección de datos de su país, por ejemplo FTC (<a href=\"https://www.ftc.gov\">www.ftc.gov</a>)."
+    ]
+   ],
+   [
+    "Contacto",
+    [
+     "Para cualquier pregunta, escriba a la dirección de correo del desarrollador indicada en la ficha de Google Play de la aplicación."
+    ]
+   ],
+   [
+    "Cambios",
+    [
+     "Podemos actualizar esta página. La fecha de actualización figura arriba."
+    ]
+   ]
+  ]
+ },
+ "zh": {
+  "name": "中文",
+  "title": "隐私政策",
+  "updated": "更新日期",
+  "intro": "本页面说明 Android 应用「US Citizenship Test」（发布者：FDDev）使用哪些数据、用途以及您的选择。本应用为独立应用，与任何政府部门无关，也不颁发任何证明。",
+  "s": [
+   [
+    "无需账户，不收集个人信息",
+    [
+     "您无需创建账户。本应用不会要求您提供姓名、电子邮箱、电话号码或身份证件。"
+    ]
+   ],
+   [
+    "您的进度保存在手机上",
+    [
+     "您的答案、成绩和设置仅保存在您的设备上，不会发送到我们的服务器。卸载应用或在设置中使用「重置」后即被删除。"
+    ]
+   ],
+   [
+    "下载题目",
+    [
+     "首次启动时以及之后大约每周一次，应用会从我们的服务器（由 Supabase 托管在欧盟境内）下载题目。与任何互联网连接一样，您的 IP 地址会被处理。我们只保留其加密哈希值，最长两小时，仅用于防止滥用。不会发送任何其他数据。我们的托管服务商可能会在其安全技术日志中保留 IP 地址数天。"
+    ]
+   ],
+   [
+    "广告（Google AdMob）",
+    [
+     "本应用依靠 Google AdMob 广告免费提供。Google 可能使用设备的广告标识符、您的 IP 地址和技术信息来展示和衡量广告并防范欺诈。",
+     "在欧洲经济区、英国和瑞士，我们会在首次启动时征求您的同意（Google 表单）。您可以随时在「设置 > 广告隐私选项」中更改选择。未同意时，广告不会个性化。",
+     "Google 隐私政策：<a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>"
+    ]
+   ],
+   [
+    "统计与崩溃报告（Firebase）",
+    [
+     "我们使用 Firebase Analytics（使用统计，例如打开的页面，与随机安装标识符关联）和 Firebase Crashlytics（应用崩溃时的技术报告）来改进应用。这些数据不包含您的姓名或答案。"
+    ]
+   ],
+   [
+    "我们不会做的事",
+    [
+     "我们不出售任何数据。",
+     "我们无法访问您的联系人、照片、文件或位置。",
+     "朗读功能使用手机自带的语音合成引擎，在设备上完成。"
+    ]
+   ],
+   [
+    "儿童",
+    [
+     "本应用面向准备 US citizenship (naturalization civics test) 考试的成年人，不面向 13 岁以下儿童。"
+    ]
+   ],
+   [
+    "您的权利",
+    [
+     "根据《通用数据保护条例》（GDPR），您可以要求访问、更正或删除您的数据，并反对其处理。由于我们不保存与您身份相关的个人数据，大部分数据都在您的设备上，您可以自行删除。对于 Google 处理的数据，请使用您的 Google 账户或设备设置（设置 > Google > 广告）。您也可以联系您所在国家的数据保护机构，例如 FTC (<a href=\"https://www.ftc.gov\">www.ftc.gov</a>)。"
+    ]
+   ],
+   [
+    "联系我们",
+    [
+     "如有任何问题，请发送邮件至本应用 Google Play 页面上显示的开发者电子邮箱。"
+    ]
+   ],
+   [
+    "变更",
+    [
+     "我们可能会更新本页面，更新日期显示在顶部。"
+    ]
+   ]
+  ]
+ },
+ "ar": {
+  "name": "العربية",
+  "dir": "rtl",
+  "title": "سياسة الخصوصية",
+  "updated": "آخر تحديث",
+  "intro": "توضح هذه الصفحة البيانات التي يستخدمها تطبيق أندرويد «US Citizenship Test» (الناشر: FDDev) وسبب استخدامها والخيارات المتاحة لك. التطبيق مستقل: لا يرتبط بأي جهة حكومية ولا يمنح أي شهادة.",
+  "s": [
+   [
+    "لا حساب ولا بيانات شخصية مطلوبة",
+    [
+     "لا تحتاج إلى إنشاء حساب. لا يطلب التطبيق اسمك ولا بريدك الإلكتروني ولا رقم هاتفك ولا أي وثيقة هوية."
+    ]
+   ],
+   [
+    "تقدّمك يبقى على هاتفك",
+    [
+     "تُحفَظ إجاباتك ونتائجك وإعداداتك على جهازك فقط، ولا تُرسَل إلى خوادمنا. وتُحذف عند إلغاء تثبيت التطبيق أو عند استخدام «إعادة الضبط» في الإعدادات."
+    ]
+   ],
+   [
+    "تنزيل الأسئلة",
+    [
+     "عند التشغيل الأول، ثم مرة في الأسبوع تقريبًا، ينزّل التطبيق الأسئلة من خادمنا (تستضيفه Supabase داخل الاتحاد الأوروبي). وكما في أي اتصال بالإنترنت، تتم معالجة عنوان IP الخاص بك. لا نحتفظ إلا ببصمة مشفّرة منه لمدة ساعتين على الأكثر، فقط لمنع إساءة الاستخدام. لا تُرسَل أي بيانات أخرى. قد يحتفظ مزوّد الاستضافة بعنوان IP بضعة أيام في سجلاته التقنية الأمنية."
+    ]
+   ],
+   [
+    "الإعلانات (Google AdMob)",
+    [
+     "التطبيق مجاني بفضل إعلانات تعرضها Google AdMob. قد تستخدم Google معرّف الإعلانات في جهازك وعنوان IP ومعلومات تقنية لعرض الإعلانات وقياسها ومكافحة الاحتيال.",
+     "في المنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا نطلب موافقتك عند التشغيل الأول (نموذج Google). يمكنك تغيير اختيارك في أي وقت من الإعدادات > خيارات خصوصية الإعلانات. بدون موافقة تكون الإعلانات غير مخصّصة.",
+     "سياسة Google: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>"
+    ]
+   ],
+   [
+    "الإحصاءات وتقارير الأعطال (Firebase)",
+    [
+     "نستخدم Firebase Analytics (إحصاءات استخدام مثل الشاشات المفتوحة، مرتبطة بمعرّف عشوائي للتثبيت) وFirebase Crashlytics (تقارير تقنية عند تعطّل التطبيق) لتحسين التطبيق. لا تتضمن هذه البيانات اسمك ولا إجاباتك."
+    ]
+   ],
+   [
+    "ما لا نفعله",
+    [
+     "لا نبيع أي بيانات.",
+     "لا نصل إلى جهات الاتصال أو الصور أو الملفات أو موقعك.",
+     "تستخدم القراءة بصوت عالٍ محرّك تحويل النص إلى كلام في هاتفك، على الجهاز نفسه."
+    ]
+   ],
+   [
+    "الأطفال",
+    [
+     "التطبيق موجّه إلى البالغين الذين يستعدون لامتحان US citizenship (naturalization civics test)، وليس موجّهًا للأطفال دون 13 عامًا."
+    ]
+   ],
+   [
+    "حقوقك",
+    [
+     "وفقًا للائحة العامة لحماية البيانات (RGPD) يمكنك طلب الاطلاع على بياناتك أو تصحيحها أو حذفها والاعتراض على معالجتها. وبما أننا لا نحتفظ بأي بيانات شخصية مرتبطة بهويتك، فإن معظم البيانات موجودة على جهازك ويمكنك حذفها. بالنسبة إلى البيانات التي تعالجها Google، استخدم إعدادات حسابك في Google أو إعدادات جهازك (الإعدادات > Google > الإعلانات). ويمكنك أيضًا مراسلة هيئة حماية البيانات في بلدك، مثل FTC (<a href=\"https://www.ftc.gov\">www.ftc.gov</a>)."
+    ]
+   ],
+   [
+    "التواصل",
+    [
+     "لأي سؤال، راسل عنوان البريد الإلكتروني للمطوّر المذكور في صفحة التطبيق على Google Play."
+    ]
+   ],
+   [
+    "التعديلات",
+    [
+     "قد نحدّث هذه الصفحة. يظهر تاريخ التحديث في الأعلى."
+    ]
+   ]
+  ]
+ },
+ "fr": {
+  "name": "Français",
+  "title": "Politique de confidentialité",
+  "updated": "Mise à jour le",
+  "intro": "Cette page explique quelles données l'application Android « US Citizenship Test » (éditeur : FDDev) utilise, pourquoi, et quels sont vos choix. L'application est indépendante : elle n'est liée à aucune administration et ne délivre aucune attestation.",
+  "s": [
+   [
+    "Pas de compte, pas de données personnelles demandées",
+    [
+     "Vous n'avez pas à créer de compte. L'application ne vous demande ni nom, ni adresse e-mail, ni numéro de téléphone, ni document d'identité."
+    ]
+   ],
+   [
+    "Vos progrès restent sur votre téléphone",
+    [
+     "Vos réponses, vos scores et vos réglages sont enregistrés uniquement sur votre appareil. Ils ne sont pas envoyés sur nos serveurs. Ils sont effacés si vous désinstallez l'application ou utilisez « Réinitialiser » dans les Réglages."
+    ]
+   ],
+   [
+    "Téléchargement des questions",
+    [
+     "Au premier lancement, puis environ une fois par semaine, l'application télécharge les questions depuis notre serveur (hébergé par Supabase, dans l'Union européenne). Comme pour toute connexion internet, votre adresse IP est traitée. Nous n'en gardons qu'une empreinte chiffrée (hachée) pendant au plus deux heures, uniquement pour limiter les abus. Aucune autre donnée n'est envoyée. Notre hébergeur peut conserver l'adresse IP quelques jours dans ses journaux techniques de sécurité."
+    ]
+   ],
+   [
+    "Publicité (Google AdMob)",
+    [
+     "L'application est gratuite grâce à la publicité affichée par Google AdMob. Google peut utiliser l'identifiant publicitaire de votre appareil, votre adresse IP et des informations techniques pour afficher des annonces, mesurer leur efficacité et lutter contre la fraude.",
+     "Dans l'Espace économique européen, au Royaume-Uni et en Suisse, nous vous demandons votre consentement au premier lancement (formulaire Google). Vous pouvez modifier ce choix à tout moment dans Réglages > Choix de confidentialité des annonces. Sans consentement, les annonces sont non personnalisées.",
+     "Politique de Google : <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>"
+    ]
+   ],
+   [
+    "Statistiques et rapports de plantage (Firebase)",
+    [
+     "Nous utilisons Firebase Analytics (statistiques d'utilisation, par exemple les écrans ouverts, liées à un identifiant aléatoire de l'installation) et Firebase Crashlytics (rapports techniques en cas de plantage) pour améliorer l'application. Ces données ne contiennent ni votre nom ni vos réponses."
+    ]
+   ],
+   [
+    "Ce que nous ne faisons pas",
+    [
+     "Nous ne vendons aucune donnée.",
+     "Nous n'avons pas accès à vos contacts, photos, fichiers ni à votre position.",
+     "La lecture à voix haute utilise le moteur de synthèse vocale de votre téléphone, sur l'appareil."
+    ]
+   ],
+   [
+    "Enfants",
+    [
+     "L'application s'adresse aux adultes qui préparent l'examen US citizenship (naturalization civics test). Elle n'est pas destinée aux enfants de moins de 13 ans."
+    ]
+   ],
+   [
+    "Vos droits",
+    [
+     "Conformément au RGPD, vous pouvez demander l'accès, la rectification ou l'effacement de données vous concernant, et vous opposer à leur traitement. Comme nous ne conservons aucune donnée personnelle liée à votre identité, la plupart des données se trouvent sur votre appareil, où vous pouvez les effacer. Pour les données traitées par Google, utilisez les réglages de votre compte Google ou de votre appareil (Réglages > Google > Annonces). Vous pouvez aussi saisir l'autorité de protection des données de votre pays, par exemple FTC (<a href=\"https://www.ftc.gov\">www.ftc.gov</a>)."
+    ]
+   ],
+   [
+    "Contact",
+    [
+     "Pour toute question, écrivez à l'adresse e-mail du développeur indiquée sur la fiche Google Play de l'application."
+    ]
+   ],
+   [
+    "Modifications",
+    [
+     "Nous pouvons mettre à jour cette page. La date de mise à jour est indiquée en haut."
+    ]
+   ]
+  ]
+ },
+ "pt": {
+  "name": "Português",
+  "title": "Política de privacidade",
+  "updated": "Atualizada em",
+  "intro": "Esta página explica que dados a aplicação Android «US Citizenship Test» (editor: FDDev) utiliza, porquê e quais são as suas escolhas. A aplicação é independente: não está ligada a nenhuma administração e não emite nenhum certificado.",
+  "s": [
+   [
+    "Sem conta, sem dados pessoais",
+    [
+     "Não precisa de criar conta. A aplicação não pede o seu nome, e-mail, telefone nem documento de identidade."
+    ]
+   ],
+   [
+    "O seu progresso fica no seu telemóvel",
+    [
+     "As suas respostas, pontuações e definições ficam guardadas apenas no seu dispositivo. Não são enviadas para os nossos servidores. São apagadas ao desinstalar a aplicação ou ao usar «Repor» nas Definições."
+    ]
+   ],
+   [
+    "Transferência das perguntas",
+    [
+     "No primeiro arranque e depois cerca de uma vez por semana, a aplicação transfere as perguntas do nosso servidor (alojado pela Supabase na União Europeia). Como em qualquer ligação à internet, o seu endereço IP é tratado. Guardamos apenas uma impressão cifrada (hash) durante no máximo duas horas, só para evitar abusos. Nenhum outro dado é enviado. O nosso fornecedor de alojamento pode guardar o endereço IP alguns dias nos seus registos técnicos de segurança."
+    ]
+   ],
+   [
+    "Publicidade (Google AdMob)",
+    [
+     "A aplicação é gratuita graças aos anúncios do Google AdMob. A Google pode usar o identificador de publicidade do dispositivo, o seu endereço IP e informações técnicas para mostrar anúncios, medi-los e combater a fraude.",
+     "No Espaço Económico Europeu, no Reino Unido e na Suíça pedimos o seu consentimento no primeiro arranque (formulário da Google). Pode mudar a sua escolha a qualquer momento em Definições > Opções de privacidade dos anúncios. Sem consentimento, os anúncios não são personalizados.",
+     "Política da Google: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>"
+    ]
+   ],
+   [
+    "Estatísticas e relatórios de falhas (Firebase)",
+    [
+     "Usamos o Firebase Analytics (estatísticas de utilização, como os ecrãs abertos, ligadas a um identificador aleatório da instalação) e o Firebase Crashlytics (relatórios técnicos quando a aplicação falha) para a melhorar. Estes dados não contêm o seu nome nem as suas respostas."
+    ]
+   ],
+   [
+    "O que não fazemos",
+    [
+     "Não vendemos nenhum dado.",
+     "Não acedemos aos seus contactos, fotos, ficheiros nem à sua localização.",
+     "A leitura em voz alta usa o motor de síntese de voz do seu telemóvel, no próprio dispositivo."
+    ]
+   ],
+   [
+    "Crianças",
+    [
+     "A aplicação destina-se a adultos que preparam o exame US citizenship (naturalization civics test). Não se destina a crianças com menos de 13 anos."
+    ]
+   ],
+   [
+    "Os seus direitos",
+    [
+     "Ao abrigo do RGPD, pode pedir o acesso, a retificação ou o apagamento dos seus dados e opor-se ao seu tratamento. Como não guardamos dados pessoais ligados à sua identidade, a maior parte dos dados está no seu dispositivo, onde os pode apagar. Para os dados tratados pela Google, use as definições da sua conta Google ou do dispositivo (Definições > Google > Anúncios). Pode também contactar a autoridade de proteção de dados do seu país, por exemplo FTC (<a href=\"https://www.ftc.gov\">www.ftc.gov</a>)."
+    ]
+   ],
+   [
+    "Contacto",
+    [
+     "Para qualquer questão, escreva para o endereço de e-mail do programador indicado na página da aplicação no Google Play."
+    ]
+   ],
+   [
+    "Alterações",
+    [
+     "Podemos atualizar esta página. A data de atualização aparece no topo."
+    ]
+   ]
+  ]
+ },
+ "ru": {
+  "name": "Русский",
+  "title": "Политика конфиденциальности",
+  "updated": "Обновлено",
+  "intro": "На этой странице объясняется, какие данные использует Android-приложение «US Citizenship Test» (издатель: FDDev), зачем и какой у вас есть выбор. Приложение независимое: оно не связано с государственными органами и не выдаёт никаких справок.",
+  "s": [
+   [
+    "Без аккаунта и без личных данных",
+    [
+     "Создавать аккаунт не нужно. Приложение не запрашивает ваше имя, адрес электронной почты, номер телефона или документ, удостоверяющий личность."
+    ]
+   ],
+   [
+    "Ваш прогресс остаётся на телефоне",
+    [
+     "Ваши ответы, результаты и настройки хранятся только на вашем устройстве. Они не отправляются на наши серверы и удаляются при удалении приложения или при использовании «Сброса» в настройках."
+    ]
+   ],
+   [
+    "Загрузка вопросов",
+    [
+     "При первом запуске, а затем примерно раз в неделю приложение загружает вопросы с нашего сервера (размещён у Supabase в Европейском союзе). Как и при любом подключении к интернету, обрабатывается ваш IP-адрес. Мы храним только его зашифрованный хеш не более двух часов, исключительно для защиты от злоупотреблений. Другие данные не отправляются. Хостинг-провайдер может хранить IP-адрес несколько дней в технических журналах безопасности."
+    ]
+   ],
+   [
+    "Реклама (Google AdMob)",
+    [
+     "Приложение бесплатное благодаря рекламе Google AdMob. Google может использовать рекламный идентификатор устройства, ваш IP-адрес и технические данные, чтобы показывать рекламу, измерять её эффективность и бороться с мошенничеством.",
+     "В Европейской экономической зоне, Великобритании и Швейцарии мы запрашиваем ваше согласие при первом запуске (форма Google). Вы можете изменить выбор в любое время: Настройки > Настройки конфиденциальности рекламы. Без согласия реклама не персонализируется.",
+     "Политика Google: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>"
+    ]
+   ],
+   [
+    "Статистика и отчёты о сбоях (Firebase)",
+    [
+     "Мы используем Firebase Analytics (статистика использования, например открытые экраны, привязанная к случайному идентификатору установки) и Firebase Crashlytics (технические отчёты при сбоях), чтобы улучшать приложение. Эти данные не содержат ни вашего имени, ни ваших ответов."
+    ]
+   ],
+   [
+    "Чего мы не делаем",
+    [
+     "Мы не продаём никакие данные.",
+     "У нас нет доступа к вашим контактам, фото, файлам и местоположению.",
+     "Чтение вслух использует синтезатор речи вашего телефона прямо на устройстве."
+    ]
+   ],
+   [
+    "Дети",
+    [
+     "Приложение предназначено для взрослых, готовящихся к экзамену US citizenship (naturalization civics test). Оно не предназначено для детей младше 13 лет."
+    ]
+   ],
+   [
+    "Ваши права",
+    [
+     "Согласно GDPR вы можете запросить доступ к своим данным, их исправление или удаление, а также возразить против их обработки. Поскольку мы не храним персональные данные, связанные с вашей личностью, большая часть данных находится на вашем устройстве, где вы можете их удалить. Для данных, обрабатываемых Google, используйте настройки аккаунта Google или устройства (Настройки > Google > Реклама). Вы также можете обратиться в орган по защите данных вашей страны, например FTC (<a href=\"https://www.ftc.gov\">www.ftc.gov</a>)."
+    ]
+   ],
+   [
+    "Контакты",
+    [
+     "По любым вопросам пишите на адрес электронной почты разработчика, указанный на странице приложения в Google Play."
+    ]
+   ],
+   [
+    "Изменения",
+    [
+     "Мы можем обновлять эту страницу. Дата обновления указана вверху."
+    ]
+   ]
+  ]
+ },
+ "de": {
+  "name": "Deutsch",
+  "title": "Datenschutzerklärung",
+  "updated": "Aktualisiert am",
+  "intro": "Diese Seite erklärt, welche Daten die Android-App „US Citizenship Test“ (Herausgeber: FDDev) verwendet, wofür und welche Wahlmöglichkeiten Sie haben. Die App ist unabhängig: Sie gehört zu keiner Behörde und stellt keine Bescheinigung aus.",
+  "s": [
+   [
+    "Kein Konto, keine persönlichen Angaben",
+    [
+     "Sie brauchen kein Konto. Die App fragt weder nach Ihrem Namen noch nach E-Mail-Adresse, Telefonnummer oder Ausweisdokument."
+    ]
+   ],
+   [
+    "Ihr Fortschritt bleibt auf Ihrem Telefon",
+    [
+     "Ihre Antworten, Ergebnisse und Einstellungen werden nur auf Ihrem Gerät gespeichert. Sie werden nicht an unsere Server gesendet. Sie werden gelöscht, wenn Sie die App deinstallieren oder in den Einstellungen „Zurücksetzen“ wählen."
+    ]
+   ],
+   [
+    "Herunterladen der Fragen",
+    [
+     "Beim ersten Start und danach etwa einmal pro Woche lädt die App die Fragen von unserem Server (gehostet von Supabase in der Europäischen Union). Wie bei jeder Internetverbindung wird Ihre IP-Adresse verarbeitet. Wir speichern davon nur einen verschlüsselten Hashwert für höchstens zwei Stunden, ausschließlich zur Missbrauchsabwehr. Es werden keine weiteren Daten gesendet. Unser Hoster kann die IP-Adresse einige Tage in seinen technischen Sicherheitsprotokollen speichern."
+    ]
+   ],
+   [
+    "Werbung (Google AdMob)",
+    [
+     "Die App ist dank Werbung von Google AdMob kostenlos. Google kann die Werbe-ID Ihres Geräts, Ihre IP-Adresse und technische Informationen nutzen, um Anzeigen zu zeigen, zu messen und Betrug zu bekämpfen.",
+     "Im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz bitten wir beim ersten Start um Ihre Einwilligung (Google-Formular). Sie können Ihre Wahl jederzeit unter Einstellungen > Datenschutzoptionen für Werbung ändern. Ohne Einwilligung sind die Anzeigen nicht personalisiert.",
+     "Datenschutzerklärung von Google: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>"
+    ]
+   ],
+   [
+    "Statistiken und Absturzberichte (Firebase)",
+    [
+     "Wir nutzen Firebase Analytics (Nutzungsstatistiken, z. B. geöffnete Bildschirme, verknüpft mit einer zufälligen Installations-ID) und Firebase Crashlytics (technische Berichte bei Abstürzen), um die App zu verbessern. Diese Daten enthalten weder Ihren Namen noch Ihre Antworten."
+    ]
+   ],
+   [
+    "Was wir nicht tun",
+    [
+     "Wir verkaufen keine Daten.",
+     "Wir haben keinen Zugriff auf Ihre Kontakte, Fotos, Dateien oder Ihren Standort.",
+     "Das Vorlesen nutzt die Sprachausgabe Ihres Telefons direkt auf dem Gerät."
+    ]
+   ],
+   [
+    "Kinder",
+    [
+     "Die App richtet sich an Erwachsene, die sich auf die Prüfung US citizenship (naturalization civics test) vorbereiten. Sie ist nicht für Kinder unter 13 Jahren bestimmt."
+    ]
+   ],
+   [
+    "Ihre Rechte",
+    [
+     "Nach der DSGVO können Sie Auskunft, Berichtigung oder Löschung Ihrer Daten verlangen und der Verarbeitung widersprechen. Da wir keine personenbezogenen Daten zu Ihrer Identität speichern, liegen die meisten Daten auf Ihrem Gerät, wo Sie sie löschen können. Für von Google verarbeitete Daten nutzen Sie die Einstellungen Ihres Google-Kontos oder Geräts (Einstellungen > Google > Anzeigen). Sie können sich auch an die Datenschutzbehörde Ihres Landes wenden, zum Beispiel FTC (<a href=\"https://www.ftc.gov\">www.ftc.gov</a>)."
+    ]
+   ],
+   [
+    "Kontakt",
+    [
+     "Bei Fragen schreiben Sie an die E-Mail-Adresse des Entwicklers auf der Google-Play-Seite der App."
+    ]
+   ],
+   [
+    "Änderungen",
+    [
+     "Wir können diese Seite aktualisieren. Das Datum der Aktualisierung steht oben."
+    ]
+   ]
+  ]
+ },
+ "it": {
+  "name": "Italiano",
+  "title": "Informativa sulla privacy",
+  "updated": "Aggiornata il",
+  "intro": "Questa pagina spiega quali dati utilizza l'app Android «US Citizenship Test» (editore: FDDev), perché e quali sono le tue scelte. L'app è indipendente: non è collegata ad alcuna amministrazione e non rilascia alcun attestato.",
+  "s": [
+   [
+    "Nessun account, nessun dato personale richiesto",
+    [
+     "Non serve creare un account. L'app non chiede nome, e-mail, numero di telefono né documenti d'identità."
+    ]
+   ],
+   [
+    "I tuoi progressi restano sul telefono",
+    [
+     "Le risposte, i punteggi e le impostazioni sono salvati solo sul tuo dispositivo. Non vengono inviati ai nostri server. Vengono cancellati se disinstalli l'app o usi «Reimposta» nelle Impostazioni."
+    ]
+   ],
+   [
+    "Download delle domande",
+    [
+     "Al primo avvio e poi circa una volta alla settimana, l'app scarica le domande dal nostro server (ospitato da Supabase nell'Unione europea). Come per ogni connessione a internet, viene trattato il tuo indirizzo IP. Ne conserviamo solo un'impronta cifrata (hash) per al massimo due ore, unicamente per prevenire abusi. Nessun altro dato viene inviato. Il nostro fornitore di hosting può conservare l'indirizzo IP per alcuni giorni nei registri tecnici di sicurezza."
+    ]
+   ],
+   [
+    "Pubblicità (Google AdMob)",
+    [
+     "L'app è gratuita grazie agli annunci di Google AdMob. Google può usare l'ID pubblicità del dispositivo, l'indirizzo IP e informazioni tecniche per mostrare annunci, misurarli e contrastare le frodi.",
+     "Nello Spazio economico europeo, nel Regno Unito e in Svizzera chiediamo il tuo consenso al primo avvio (modulo Google). Puoi cambiare la tua scelta in qualsiasi momento in Impostazioni > Scelte sulla privacy degli annunci. Senza consenso, gli annunci non sono personalizzati.",
+     "Norme di Google: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>"
+    ]
+   ],
+   [
+    "Statistiche e rapporti sugli arresti anomali (Firebase)",
+    [
+     "Usiamo Firebase Analytics (statistiche d'uso, ad esempio le schermate aperte, collegate a un identificativo casuale dell'installazione) e Firebase Crashlytics (rapporti tecnici in caso di arresto anomalo) per migliorare l'app. Questi dati non contengono né il tuo nome né le tue risposte."
+    ]
+   ],
+   [
+    "Cosa non facciamo",
+    [
+     "Non vendiamo alcun dato.",
+     "Non accediamo a contatti, foto, file o posizione.",
+     "La lettura ad alta voce usa la sintesi vocale del telefono, sul dispositivo."
+    ]
+   ],
+   [
+    "Minori",
+    [
+     "L'app è destinata agli adulti che preparano l'esame US citizenship (naturalization civics test). Non è rivolta ai minori di 13 anni."
+    ]
+   ],
+   [
+    "I tuoi diritti",
+    [
+     "In base al GDPR puoi chiedere l'accesso, la rettifica o la cancellazione dei tuoi dati e opporti al trattamento. Poiché non conserviamo dati personali legati alla tua identità, la maggior parte dei dati si trova sul tuo dispositivo, dove puoi cancellarli. Per i dati trattati da Google, usa le impostazioni del tuo account Google o del dispositivo (Impostazioni > Google > Annunci). Puoi anche rivolgerti all'autorità per la protezione dei dati del tuo paese, ad esempio FTC (<a href=\"https://www.ftc.gov\">www.ftc.gov</a>)."
+    ]
+   ],
+   [
+    "Contatti",
+    [
+     "Per qualsiasi domanda, scrivi all'indirizzo e-mail dello sviluppatore indicato nella pagina Google Play dell'app."
+    ]
+   ],
+   [
+    "Modifiche",
+    [
+     "Possiamo aggiornare questa pagina. La data di aggiornamento è indicata in alto."
+    ]
+   ]
+  ]
+ },
+ "tr": {
+  "name": "Türkçe",
+  "title": "Gizlilik politikası",
+  "updated": "Güncellenme tarihi",
+  "intro": "Bu sayfa, “US Citizenship Test” Android uygulamasının (yayıncı: FDDev) hangi verileri neden kullandığını ve seçeneklerinizi açıklar. Uygulama bağımsızdır: hiçbir resmî kurumla bağlantısı yoktur ve belge vermez.",
+  "s": [
+   [
+    "Hesap yok, kişisel bilgi istenmez",
+    [
+     "Hesap oluşturmanız gerekmez. Uygulama adınızı, e-posta adresinizi, telefon numaranızı veya kimlik belgenizi istemez."
+    ]
+   ],
+   [
+    "İlerlemeniz telefonunuzda kalır",
+    [
+     "Cevaplarınız, puanlarınız ve ayarlarınız yalnızca cihazınızda saklanır. Sunucularımıza gönderilmez. Uygulamayı kaldırdığınızda veya Ayarlar'da “Sıfırla”yı kullandığınızda silinir."
+    ]
+   ],
+   [
+    "Soruların indirilmesi",
+    [
+     "İlk açılışta ve sonra yaklaşık haftada bir, uygulama soruları sunucumuzdan (Avrupa Birliği'nde Supabase tarafından barındırılır) indirir. Her internet bağlantısında olduğu gibi IP adresiniz işlenir. Bunun yalnızca şifrelenmiş bir özetini (hash) en fazla iki saat, sadece kötüye kullanımı önlemek için saklarız. Başka hiçbir veri gönderilmez. Barındırma sağlayıcımız IP adresini güvenlik amaçlı teknik kayıtlarında birkaç gün saklayabilir."
+    ]
+   ],
+   [
+    "Reklamlar (Google AdMob)",
+    [
+     "Uygulama, Google AdMob reklamları sayesinde ücretsizdir. Google, reklam göstermek, ölçmek ve dolandırıcılıkla mücadele etmek için cihazınızın reklam kimliğini, IP adresinizi ve teknik bilgileri kullanabilir.",
+     "Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de ilk açılışta onayınızı isteriz (Google formu). Seçiminizi istediğiniz zaman Ayarlar > Reklam gizliliği seçenekleri bölümünden değiştirebilirsiniz. Onay vermezseniz reklamlar kişiselleştirilmez.",
+     "Google politikası: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>"
+    ]
+   ],
+   [
+    "İstatistikler ve çökme raporları (Firebase)",
+    [
+     "Uygulamayı geliştirmek için Firebase Analytics (açılan ekranlar gibi, rastgele bir kurulum kimliğine bağlı kullanım istatistikleri) ve Firebase Crashlytics (uygulama çöktüğünde teknik raporlar) kullanıyoruz. Bu veriler adınızı veya cevaplarınızı içermez."
+    ]
+   ],
+   [
+    "Yapmadıklarımız",
+    [
+     "Hiçbir veri satmayız.",
+     "Kişilerinize, fotoğraflarınıza, dosyalarınıza veya konumunuza erişmeyiz.",
+     "Sesli okuma, telefonunuzun kendi metin okuma motorunu cihaz üzerinde kullanır."
+    ]
+   ],
+   [
+    "Çocuklar",
+    [
+     "Uygulama, US citizenship (naturalization civics test) sınavına hazırlanan yetişkinler içindir. 13 yaşın altındaki çocuklara yönelik değildir."
+    ]
+   ],
+   [
+    "Haklarınız",
+    [
+     "GDPR kapsamında verilerinize erişim, düzeltme veya silme talep edebilir ve işlenmesine itiraz edebilirsiniz. Kimliğinize bağlı kişisel veri saklamadığımız için verilerin çoğu cihazınızdadır ve oradan silebilirsiniz. Google'ın işlediği veriler için Google hesabınızın veya cihazınızın ayarlarını kullanın (Ayarlar > Google > Reklamlar). Ülkenizdeki veri koruma kurumuna da başvurabilirsiniz, örneğin FTC (<a href=\"https://www.ftc.gov\">www.ftc.gov</a>)."
+    ]
+   ],
+   [
+    "İletişim",
+    [
+     "Her türlü soru için uygulamanın Google Play sayfasında belirtilen geliştirici e-posta adresine yazın."
+    ]
+   ],
+   [
+    "Değişiklikler",
+    [
+     "Bu sayfayı güncelleyebiliriz. Güncelleme tarihi en üstte yer alır."
+    ]
+   ]
+  ]
+ },
+ "nl": {
+  "name": "Nederlands",
+  "title": "Privacybeleid",
+  "updated": "Bijgewerkt op",
+  "intro": "Deze pagina legt uit welke gegevens de Android-app “US Citizenship Test” (uitgever: FDDev) gebruikt, waarom, en welke keuzes u heeft. De app is onafhankelijk: hij is niet verbonden aan een overheidsinstantie en geeft geen certificaat af.",
+  "s": [
+   [
+    "Geen account, geen persoonsgegevens gevraagd",
+    [
+     "U hoeft geen account aan te maken. De app vraagt niet om uw naam, e-mailadres, telefoonnummer of identiteitsbewijs."
+    ]
+   ],
+   [
+    "Uw voortgang blijft op uw telefoon",
+    [
+     "Uw antwoorden, scores en instellingen worden alleen op uw apparaat opgeslagen. Ze worden niet naar onze servers gestuurd. Ze worden gewist als u de app verwijdert of “Resetten” gebruikt in Instellingen."
+    ]
+   ],
+   [
+    "Downloaden van de vragen",
+    [
+     "Bij de eerste start, en daarna ongeveer één keer per week, downloadt de app de vragen van onze server (gehost door Supabase, in de Europese Unie). Zoals bij elke internetverbinding wordt uw IP-adres verwerkt. Wij bewaren daarvan alleen een versleutelde (gehashte) vingerafdruk, hoogstens twee uur, uitsluitend om misbruik te beperken. Er worden geen andere gegevens verstuurd. Onze hostingprovider kan het IP-adres enkele dagen bewaren in technische beveiligingslogs."
+    ]
+   ],
+   [
+    "Advertenties (Google AdMob)",
+    [
+     "De app is gratis dankzij advertenties van Google AdMob. Google kan de advertentie-ID van uw apparaat, uw IP-adres en technische informatie gebruiken om advertenties te tonen, hun effect te meten en fraude te bestrijden.",
+     "In de Europese Economische Ruimte, het Verenigd Koninkrijk en Zwitserland vragen wij bij de eerste start om uw toestemming (formulier van Google). U kunt deze keuze altijd wijzigen via Instellingen > Privacykeuzes voor advertenties. Zonder toestemming zijn de advertenties niet gepersonaliseerd.",
+     "Beleid van Google: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>"
+    ]
+   ],
+   [
+    "Statistieken en crashrapporten (Firebase)",
+    [
+     "Wij gebruiken Firebase Analytics (gebruiksstatistieken, bijvoorbeeld geopende schermen, gekoppeld aan een willekeurige ID van de installatie) en Firebase Crashlytics (technische rapporten bij een crash) om de app te verbeteren. Deze gegevens bevatten niet uw naam of uw antwoorden."
+    ]
+   ],
+   [
+    "Wat wij niet doen",
+    [
+     "Wij verkopen geen gegevens.",
+     "Wij hebben geen toegang tot uw contacten, foto's, bestanden of locatie.",
+     "Voorlezen gebruikt de spraaksynthese van uw telefoon, op het apparaat zelf."
+    ]
+   ],
+   [
+    "Kinderen",
+    [
+     "De app is bedoeld voor volwassenen die zich voorbereiden op het examen US citizenship (naturalization civics test). Hij is niet bedoeld voor kinderen jonger dan 13 jaar."
+    ]
+   ],
+   [
+    "Uw rechten",
+    [
+     "Op grond van de AVG kunt u inzage, correctie of verwijdering van uw gegevens vragen en bezwaar maken tegen de verwerking. Omdat wij geen persoonsgegevens bewaren die aan uw identiteit zijn gekoppeld, staan de meeste gegevens op uw apparaat, waar u ze kunt wissen. Voor gegevens die Google verwerkt, gebruikt u de instellingen van uw Google-account of apparaat (Instellingen > Google > Advertenties). U kunt ook contact opnemen met de gegevensbeschermingsautoriteit van uw land, bijvoorbeeld FTC (<a href=\"https://www.ftc.gov\">www.ftc.gov</a>)."
+    ]
+   ],
+   [
+    "Contact",
+    [
+     "Voor vragen kunt u mailen naar het e-mailadres van de ontwikkelaar op de Google Play-pagina van de app."
+    ]
+   ],
+   [
+    "Wijzigingen",
+    [
+     "Wij kunnen deze pagina bijwerken. De datum van de laatste wijziging staat bovenaan."
+    ]
+   ]
+  ]
+ }
+};
+const ORDER = ["en","es","zh","ar","fr","pt","ru","de","it","tr","nl"];
+function pick() {
+  const h = location.hash.slice(1);
+  if (T[h]) return h;
+  for (const l of navigator.languages || [navigator.language || "en"]) { const k = l.toLowerCase().slice(0, 2); if (T[k]) return k; }
+  return "en";
+}
+function render(lang) {
+  const t = T[lang];
+  document.documentElement.lang = lang === "zh" ? "zh-CN" : lang;
+  document.documentElement.dir = t.dir || "ltr";
+  document.title = "US Citizenship Test – " + t.title;
+  document.getElementById("langs").innerHTML = ORDER.map((k) => `<button type="button" lang="${k}" aria-pressed="${k === lang}" data-l="${k}">${T[k].name}</button>`).join("");
+  document.getElementById("policy").innerHTML =
+    `<h1>US Citizenship Test : ${t.title}</h1><p class="date">${t.updated} ${UPDATED}</p><p>${t.intro}</p>` +
+    t.s.map(([h, ps]) => `<h2>${h}</h2>` + (ps.length > 1 && h === t.s[5][0] ? `<ul>${ps.map((p) => `<li>${p}</li>`).join("")}</ul>` : ps.map((p) => `<p>${p}</p>`).join(""))).join("");
+  document.getElementById("foot").textContent = "FDDev · US Citizenship Test (Android)";
+}
+document.getElementById("langs").addEventListener("click", (e) => { const l = e.target.dataset.l; if (l) { history.replaceState(null, "", "#" + l); render(l); } });
+window.addEventListener("hashchange", () => render(pick()));
+render(pick());
+</script>
+<noscript><p style="max-width:720px;margin:0 auto;padding:16px">Enable JavaScript to read the privacy policy.</p></noscript>
+</body>
+</html>

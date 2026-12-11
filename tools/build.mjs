@@ -67,6 +67,8 @@ const APPS = {
           order: ["es", "en", "ar", "fr", "pt", "it", "de", "tr", "ru", "zh", "nl"], brand: ["#A3141B", "#FF8E8F"] },
   einbuergerungstest: { app: "Einbürgerungstest", exam: "Einbürgerungstest", dpa: link("BfDI", "www.bfdi.bund.de"),
           order: ["de", "en", "tr", "ar", "ru", "fr", "es", "pt", "it", "zh", "nl"], brand: ["#2E2A25", "#E3C27A"] },
+  "us-citizenship-test": { app: "US Citizenship Test", exam: "US citizenship (naturalization civics test)", dpa: link("FTC", "www.ftc.gov"),
+          order: ["en", "es", "zh", "ar", "fr", "pt", "ru", "de", "it", "tr", "nl"], brand: ["#1B3A6B", "#A9C3F0"] },
 };
 
 for (const [dir, a] of Object.entries(APPS)) {
