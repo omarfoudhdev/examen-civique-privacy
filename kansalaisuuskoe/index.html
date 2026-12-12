@@ -1,0 +1,858 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kansalaisuuskoe Harjoitus – Privacy policy</title>
+<meta name="description" content="Privacy policy of the Android app Kansalaisuuskoe Harjoitus.">
+<style>
+:root { --bg: #F4F6FA; --surface: #FFFFFF; --fg: #141A26; --muted: #5A6273; --line: #D9DEE7; --brand: #003580; }
+@media (prefers-color-scheme: dark) { :root { --bg: #10141C; --surface: #171D28; --fg: #E8ECF3; --muted: #A3ACBC; --line: #2B3342; --brand: #AFC6F2; color-scheme: dark } }
+* { box-sizing: border-box }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 "Atkinson Hyperlegible", "Segoe UI", system-ui, -apple-system, sans-serif }
+main { max-width: 720px; margin: 0 auto; padding: 32px 16px 56px }
+nav { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 24px }
+nav button { border: 1px solid var(--line); background: var(--surface); color: var(--fg); border-radius: 999px; padding: 6px 12px; font: inherit; font-size: 14px; cursor: pointer }
+nav button[aria-pressed="true"] { background: var(--brand); border-color: var(--brand); color: var(--surface) }
+nav button:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px }
+h1 { font-size: 1.8rem; line-height: 1.2; margin: 0 0 4px }
+.date { color: var(--muted); margin: 0 0 24px }
+h2 { font-size: 1.15rem; margin: 28px 0 6px }
+p, li { margin: 0 0 10px }
+ul { padding-inline-start: 22px }
+a { color: var(--brand) }
+footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px }
+[dir="rtl"] body, [dir="rtl"] main { text-align: right }
+</style>
+</head>
+<body>
+<main>
+  <nav id="langs" aria-label="Langue / Language"></nav>
+  <article id="policy"></article>
+  <footer id="foot"></footer>
+</main>
+<script>
+// Each language: title, updated label, intro, sections [heading, paragraphs or list].
+// Facts are the same in every language; French is the reference text.
+const UPDATED = "2026-11-30";
+const T = {
+ "fi": {
+  "name": "Suomi",
+  "title": "Tietosuojaseloste",
+  "updated": "Päivitetty",
+  "intro": "Tällä sivulla kerrotaan, mitä tietoja Android-sovellus ”Kansalaisuuskoe Harjoitus” (julkaisija: FDDev) käyttää, mihin tarkoitukseen ja mitä valintoja sinulla on. Sovellus on itsenäinen: se ei liity mihinkään viranomaiseen eikä myönnä todistuksia.",
+  "s": [
+   [
+    "Ei tiliä, ei henkilötietoja",
+    [
+     "Sinun ei tarvitse luoda tiliä. Sovellus ei koskaan kysy nimeäsi, sähköpostiosoitettasi, puhelinnumeroasi eikä henkilöllisyystodistustasi."
+    ]
+   ],
+   [
+    "Edistymisesi pysyy puhelimessasi",
+    [
+     "Vastauksesi, tuloksesi ja asetuksesi tallennetaan vain laitteellesi. Niitä ei lähetetä palvelimillemme. Ne poistetaan, jos poistat sovelluksen tai käytät Asetuksissa toimintoa ”Poista edistymiseni”."
+    ]
+   ],
+   [
+    "Kysymysten lataaminen",
+    [
+     "Ensimmäisellä käynnistyskerralla ja sen jälkeen noin kerran viikossa sovellus lataa kysymykset palvelimeltamme (palvelinta ylläpitää Supabase Euroopan unionissa). Kuten kaikissa internetyhteyksissä, IP-osoitettasi käsitellään. Säilytämme siitä vain salatun (tiivistetyn) sormenjäljen enintään kaksi tuntia ja ainoastaan väärinkäytösten estämiseksi. Muita tietoja ei lähetetä. Palveluntarjoajamme voi säilyttää IP-osoitteen muutaman päivän teknisissä tietoturvalokeissaan."
+    ]
+   ],
+   [
+    "Mainokset (Google AdMob)",
+    [
+     "Sovellus on maksuton Google AdMobin näyttämien mainosten ansiosta. Google voi käyttää laitteesi mainostunnusta, IP-osoitettasi ja teknisiä tietoja mainosten näyttämiseen, niiden tehon mittaamiseen ja petosten torjuntaan.",
+     "Euroopan talousalueella, Yhdistyneessä kuningaskunnassa ja Sveitsissä pyydämme suostumustasi ensimmäisellä käynnistyskerralla (Googlen lomake). Voit muuttaa valintaasi milloin tahansa kohdassa Asetukset > Mainosten tietosuojavalinnat. Ilman suostumusta mainokset eivät ole personoituja.",
+     "Googlen tietosuojakäytäntö: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>"
+    ]
+   ],
+   [
+    "Tilastot ja kaatumisraportit (Firebase)",
+    [
+     "Käytämme sovelluksen parantamiseen Firebase Analyticsia (käyttötilastot, esimerkiksi avatut näkymät, jotka liitetään asennuksen satunnaiseen tunnisteeseen) ja Firebase Crashlyticsia (tekniset raportit sovelluksen kaatuessa). Nämä tiedot eivät sisällä nimeäsi eivätkä vastauksiasi."
+    ]
+   ],
+   [
+    "Mitä emme tee",
+    [
+     "Emme myy mitään tietoja.",
+     "Meillä ei ole pääsyä yhteystietoihisi, valokuviisi, tiedostoihisi tai sijaintiisi.",
+     "Ääneen lukeminen käyttää puhelimesi omaa puhesynteesiä suoraan laitteella."
+    ]
+   ],
+   [
+    "Lapset",
+    [
+     "Sovellus on tarkoitettu aikuisille, jotka valmistautuvat kansalaisuuskokeeseen. Sitä ei ole tarkoitettu alle 13-vuotiaille lapsille."
+    ]
+   ],
+   [
+    "Oikeutesi",
+    [
+     "Yleisen tietosuoja-asetuksen (GDPR) nojalla voit pyytää pääsyä sinua koskeviin tietoihin, niiden oikaisemista tai poistamista sekä vastustaa niiden käsittelyä. Koska emme säilytä henkilöllisyyteesi liitettyjä henkilötietoja, useimmat tiedot ovat laitteellasi, jossa voit poistaa ne. Googlen käsittelemien tietojen osalta käytä Google-tilisi tai laitteesi asetuksia (Asetukset > Google > Mainokset). Voit myös ottaa yhteyttä maasi tietosuojaviranomaiseen, esimerkiksi: Tietosuojavaltuutetun toimisto (<a href=\"https://tietosuoja.fi\">tietosuoja.fi</a>)."
+    ]
+   ],
+   [
+    "Yhteystiedot",
+    [
+     "Jos sinulla on kysyttävää, kirjoita kehittäjän sähköpostiosoitteeseen, joka on ilmoitettu sovelluksen Google Play -sivulla."
+    ]
+   ],
+   [
+    "Muutokset",
+    [
+     "Voimme päivittää tätä sivua. Päivityspäivä näkyy sivun yläosassa."
+    ]
+   ]
+  ]
+ },
+ "sv": {
+  "name": "Svenska",
+  "title": "Integritetspolicy",
+  "updated": "Uppdaterad",
+  "intro": "Den här sidan förklarar vilka uppgifter Android-appen ”Kansalaisuuskoe Harjoitus” (utgivare: FDDev) använder, varför, och vilka val du har. Appen är fristående: den är inte knuten till någon myndighet och utfärdar inga intyg.",
+  "s": [
+   [
+    "Inget konto, inga personuppgifter efterfrågas",
+    [
+     "Du behöver inte skapa något konto. Appen frågar aldrig efter ditt namn, din e-postadress, ditt telefonnummer eller någon id-handling."
+    ]
+   ],
+   [
+    "Dina framsteg stannar på din telefon",
+    [
+     "Dina svar, resultat och inställningar sparas bara på din enhet. De skickas inte till våra servrar. De raderas om du avinstallerar appen eller använder ”Radera mina framsteg” i Inställningar."
+    ]
+   ],
+   [
+    "Nedladdning av frågorna",
+    [
+     "Vid första starten, och sedan ungefär en gång i veckan, laddar appen ner frågorna från vår server (som drivs av Supabase inom Europeiska unionen). Som vid all internetanslutning behandlas din IP-adress. Vi sparar endast ett krypterat (hashat) fingeravtryck av den i högst två timmar, enbart för att förhindra missbruk. Inga andra uppgifter skickas. Vår leverantör av serverdrift kan spara IP-adressen i några dagar i sina tekniska säkerhetsloggar."
+    ]
+   ],
+   [
+    "Annonser (Google AdMob)",
+    [
+     "Appen är gratis tack vare annonser från Google AdMob. Google kan använda enhetens annons-id, din IP-adress och teknisk information för att visa annonser, mäta deras effekt och motverka bedrägerier.",
+     "Inom Europeiska ekonomiska samarbetsområdet, i Storbritannien och i Schweiz ber vi om ditt samtycke vid första starten (Googles formulär). Du kan när som helst ändra ditt val under Inställningar > Integritetsval för annonser. Utan samtycke är annonserna inte personanpassade.",
+     "Googles policy: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>"
+    ]
+   ],
+   [
+    "Statistik och kraschrapporter (Firebase)",
+    [
+     "Vi använder Firebase Analytics (användningsstatistik, till exempel vilka skärmar som öppnas, kopplad till ett slumpmässigt installations-id) och Firebase Crashlytics (tekniska rapporter när appen kraschar) för att förbättra appen. Uppgifterna innehåller varken ditt namn eller dina svar."
+    ]
+   ],
+   [
+    "Det här gör vi inte",
+    [
+     "Vi säljer inga uppgifter.",
+     "Vi har ingen åtkomst till dina kontakter, foton, filer eller din plats.",
+     "Uppläsningen använder telefonens egen talsyntes, direkt på enheten."
+    ]
+   ],
+   [
+    "Barn",
+    [
+     "Appen riktar sig till vuxna som förbereder sig för det finska medborgarskapsprovet (kansalaisuuskoe). Den är inte avsedd för barn under 13 år."
+    ]
+   ],
+   [
+    "Dina rättigheter",
+    [
+     "Enligt dataskyddsförordningen (GDPR) kan du begära tillgång till, rättelse eller radering av uppgifter om dig och invända mot behandlingen. Eftersom vi inte sparar några personuppgifter som är kopplade till din identitet finns de flesta uppgifterna på din enhet, där du kan radera dem. För uppgifter som Google behandlar använder du inställningarna i ditt Google-konto eller på enheten (Inställningar > Google > Annonser). Du kan också vända dig till dataskyddsmyndigheten i ditt land, till exempel Tietosuojavaltuutetun toimisto (<a href=\"https://tietosuoja.fi\">tietosuoja.fi</a>)."
+    ]
+   ],
+   [
+    "Kontakt",
+    [
+     "Vid frågor kan du skriva till utvecklarens e-postadress som anges på appens sida på Google Play."
+    ]
+   ],
+   [
+    "Ändringar",
+    [
+     "Vi kan uppdatera den här sidan. Datum för senaste ändring står högst upp."
+    ]
+   ]
+  ]
+ },
+ "en": {
+  "name": "English",
+  "title": "Privacy policy",
+  "updated": "Updated on",
+  "intro": "This page explains what data the Android app “Kansalaisuuskoe Harjoitus” (publisher: FDDev) uses, why, and what your choices are. The app is independent: it is not linked to any government body and issues no certificate.",
+  "s": [
+   [
+    "No account, no personal details requested",
+    [
+     "You do not need an account. The app never asks for your name, email address, phone number or identity document."
+    ]
+   ],
+   [
+    "Your progress stays on your phone",
+    [
+     "Your answers, scores and settings are stored only on your device. They are not sent to our servers. They are deleted when you uninstall the app or use “Reset” in Settings."
+    ]
+   ],
+   [
+    "Downloading the questions",
+    [
+     "On first launch, then about once a week, the app downloads the questions from our server (hosted by Supabase in the European Union). As with any internet connection, your IP address is processed. We only keep a hashed fingerprint of it for at most two hours, solely to prevent abuse. No other data is sent. Our host may keep the IP address for a few days in its technical security logs."
+    ]
+   ],
+   [
+    "Advertising (Google AdMob)",
+    [
+     "The app is free thanks to ads shown by Google AdMob. Google may use your device's advertising ID, your IP address and technical information to show ads, measure them and fight fraud.",
+     "In the European Economic Area, the UK and Switzerland, we ask for your consent on first launch (Google form). You can change your choice at any time in Settings > Ad privacy choices. Without consent, ads are not personalised.",
+     "Google's policy: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>"
+    ]
+   ],
+   [
+    "Statistics and crash reports (Firebase)",
+    [
+     "We use Firebase Analytics (usage statistics, such as screens opened, linked to a random installation ID) and Firebase Crashlytics (technical reports when the app crashes) to improve the app. This data contains neither your name nor your answers."
+    ]
+   ],
+   [
+    "What we do not do",
+    [
+     "We do not sell any data.",
+     "We have no access to your contacts, photos, files or location.",
+     "Read-aloud uses your phone's own text-to-speech engine, on the device."
+    ]
+   ],
+   [
+    "Children",
+    [
+     "The app is meant for adults preparing the Finnish citizenship (kansalaisuuskoe) exam. It is not directed at children under 13."
+    ]
+   ],
+   [
+    "Your rights",
+    [
+     "Under the GDPR you can ask to access, correct or erase data about you, and object to its processing. As we keep no personal data linked to your identity, most data is on your device, where you can delete it. For data processed by Google, use your Google account or device settings (Settings > Google > Ads). You may also contact the data protection authority of your country, for example Tietosuojavaltuutetun toimisto (<a href=\"https://tietosuoja.fi\">tietosuoja.fi</a>)."
+    ]
+   ],
+   [
+    "Contact",
+    [
+     "For any question, write to the developer email address shown on the app's Google Play page."
+    ]
+   ],
+   [
+    "Changes",
+    [
+     "We may update this page. The update date is shown at the top."
+    ]
+   ]
+  ]
+ },
+ "ru": {
+  "name": "Русский",
+  "title": "Политика конфиденциальности",
+  "updated": "Обновлено",
+  "intro": "На этой странице объясняется, какие данные использует Android-приложение «Kansalaisuuskoe Harjoitus» (издатель: FDDev), зачем и какой у вас есть выбор. Приложение независимое: оно не связано с государственными органами и не выдаёт никаких справок.",
+  "s": [
+   [
+    "Без аккаунта и без личных данных",
+    [
+     "Создавать аккаунт не нужно. Приложение не запрашивает ваше имя, адрес электронной почты, номер телефона или документ, удостоверяющий личность."
+    ]
+   ],
+   [
+    "Ваш прогресс остаётся на телефоне",
+    [
+     "Ваши ответы, результаты и настройки хранятся только на вашем устройстве. Они не отправляются на наши серверы и удаляются при удалении приложения или при использовании «Сброса» в настройках."
+    ]
+   ],
+   [
+    "Загрузка вопросов",
+    [
+     "При первом запуске, а затем примерно раз в неделю приложение загружает вопросы с нашего сервера (размещён у Supabase в Европейском союзе). Как и при любом подключении к интернету, обрабатывается ваш IP-адрес. Мы храним только его зашифрованный хеш не более двух часов, исключительно для защиты от злоупотреблений. Другие данные не отправляются. Хостинг-провайдер может хранить IP-адрес несколько дней в технических журналах безопасности."
+    ]
+   ],
+   [
+    "Реклама (Google AdMob)",
+    [
+     "Приложение бесплатное благодаря рекламе Google AdMob. Google может использовать рекламный идентификатор устройства, ваш IP-адрес и технические данные, чтобы показывать рекламу, измерять её эффективность и бороться с мошенничеством.",
+     "В Европейской экономической зоне, Великобритании и Швейцарии мы запрашиваем ваше согласие при первом запуске (форма Google). Вы можете изменить выбор в любое время: Настройки > Настройки конфиденциальности рекламы. Без согласия реклама не персонализируется.",
+     "Политика Google: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>"
+    ]
+   ],
+   [
+    "Статистика и отчёты о сбоях (Firebase)",
+    [
+     "Мы используем Firebase Analytics (статистика использования, например открытые экраны, привязанная к случайному идентификатору установки) и Firebase Crashlytics (технические отчёты при сбоях), чтобы улучшать приложение. Эти данные не содержат ни вашего имени, ни ваших ответов."
+    ]
+   ],
+   [
+    "Чего мы не делаем",
+    [
+     "Мы не продаём никакие данные.",
+     "У нас нет доступа к вашим контактам, фото, файлам и местоположению.",
+     "Чтение вслух использует синтезатор речи вашего телефона прямо на устройстве."
+    ]
+   ],
+   [
+    "Дети",
+    [
+     "Приложение предназначено для взрослых, готовящихся к экзамену на финское гражданство (kansalaisuuskoe). Оно не предназначено для детей младше 13 лет."
+    ]
+   ],
+   [
+    "Ваши права",
+    [
+     "Согласно GDPR вы можете запросить доступ к своим данным, их исправление или удаление, а также возразить против их обработки. Поскольку мы не храним персональные данные, связанные с вашей личностью, большая часть данных находится на вашем устройстве, где вы можете их удалить. Для данных, обрабатываемых Google, используйте настройки аккаунта Google или устройства (Настройки > Google > Реклама). Вы также можете обратиться в орган по защите данных вашей страны, например Tietosuojavaltuutetun toimisto (<a href=\"https://tietosuoja.fi\">tietosuoja.fi</a>)."
+    ]
+   ],
+   [
+    "Контакты",
+    [
+     "По любым вопросам пишите на адрес электронной почты разработчика, указанный на странице приложения в Google Play."
+    ]
+   ],
+   [
+    "Изменения",
+    [
+     "Мы можем обновлять эту страницу. Дата обновления указана вверху."
+    ]
+   ]
+  ]
+ },
+ "et": {
+  "name": "Eesti",
+  "title": "Privaatsuspoliitika",
+  "updated": "Uuendatud",
+  "intro": "Sellel lehel selgitatakse, milliseid andmeid kasutab Androidi rakendus „Kansalaisuuskoe Harjoitus“ (väljaandja: FDDev), miks ja millised valikud teil on. Rakendus on sõltumatu: see ei ole seotud ühegi riigiasutusega ega väljasta tõendeid.",
+  "s": [
+   [
+    "Kontot ega isikuandmeid ei küsita",
+    [
+     "Te ei pea kontot looma. Rakendus ei küsi kunagi teie nime, e-posti aadressi, telefoninumbrit ega isikut tõendavat dokumenti."
+    ]
+   ],
+   [
+    "Teie edusammud jäävad teie telefoni",
+    [
+     "Teie vastused, tulemused ja seaded salvestatakse ainult teie seadmesse. Neid ei saadeta meie serveritesse. Need kustutatakse, kui eemaldate rakenduse või kasutate seadetes valikut „Kustuta minu edenemine“."
+    ]
+   ],
+   [
+    "Küsimuste allalaadimine",
+    [
+     "Esimesel käivitamisel ja seejärel umbes kord nädalas laadib rakendus küsimused alla meie serverist (seda majutab Supabase Euroopa Liidus). Nagu iga internetiühenduse puhul, töödeldakse teie IP-aadressi. Säilitame sellest ainult krüpteeritud (räsitud) sõrmejälje kõige rohkem kaks tundi ja üksnes kuritarvituste ennetamiseks. Muid andmeid ei saadeta. Meie majutusteenuse pakkuja võib säilitada IP-aadressi mõne päeva oma tehnilistes turvalogides."
+    ]
+   ],
+   [
+    "Reklaamid (Google AdMob)",
+    [
+     "Rakendus on tasuta tänu Google AdMobi kuvatavatele reklaamidele. Google võib kasutada teie seadme reklaami-ID-d, teie IP-aadressi ja tehnilist teavet, et reklaame kuvada, nende tulemuslikkust mõõta ja pettusi tõkestada.",
+     "Euroopa Majanduspiirkonnas, Ühendkuningriigis ja Šveitsis küsime esimesel käivitamisel teie nõusolekut (Google'i vorm). Saate oma valikut igal ajal muuta jaotises Seaded > Reklaamide privaatsusvalikud. Ilma nõusolekuta ei ole reklaamid isikupärastatud.",
+     "Google'i privaatsuspoliitika: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>"
+    ]
+   ],
+   [
+    "Statistika ja krahhiaruanded (Firebase)",
+    [
+     "Kasutame rakenduse täiustamiseks Firebase Analyticsit (kasutusstatistika, näiteks avatud ekraanid, mis on seotud installi juhusliku ID-ga) ja Firebase Crashlyticsit (tehnilised aruanded rakenduse krahhi korral). Need andmed ei sisalda teie nime ega vastuseid."
+    ]
+   ],
+   [
+    "Mida me ei tee",
+    [
+     "Me ei müü mingeid andmeid.",
+     "Meil puudub juurdepääs teie kontaktidele, fotodele, failidele ja asukohale.",
+     "Ettelugemine kasutab teie telefoni enda kõnesünteesi otse seadmes."
+    ]
+   ],
+   [
+    "Lapsed",
+    [
+     "Rakendus on mõeldud täiskasvanutele, kes valmistuvad Soome kodakondsuseksamiks (kansalaisuuskoe). See ei ole mõeldud alla 13-aastastele lastele."
+    ]
+   ],
+   [
+    "Teie õigused",
+    [
+     "Isikuandmete kaitse üldmääruse (GDPR) alusel võite taotleda juurdepääsu oma andmetele, nende parandamist või kustutamist ning esitada vastuväiteid nende töötlemisele. Kuna me ei säilita teie isikuga seotud isikuandmeid, on enamik andmeid teie seadmes, kus saate need kustutada. Google'i töödeldavate andmete puhul kasutage oma Google'i konto või seadme seadeid (Seaded > Google > Reklaamid). Võite pöörduda ka oma riigi andmekaitseasutuse poole, näiteks: Tietosuojavaltuutetun toimisto (<a href=\"https://tietosuoja.fi\">tietosuoja.fi</a>)."
+    ]
+   ],
+   [
+    "Kontakt",
+    [
+     "Küsimuste korral kirjutage arendaja e-posti aadressile, mis on märgitud rakenduse Google Play lehel."
+    ]
+   ],
+   [
+    "Muudatused",
+    [
+     "Võime seda lehte uuendada. Uuendamise kuupäev on näidatud üleval."
+    ]
+   ]
+  ]
+ },
+ "ar": {
+  "name": "العربية",
+  "dir": "rtl",
+  "title": "سياسة الخصوصية",
+  "updated": "آخر تحديث",
+  "intro": "توضح هذه الصفحة البيانات التي يستخدمها تطبيق أندرويد «Kansalaisuuskoe Harjoitus» (الناشر: FDDev) وسبب استخدامها والخيارات المتاحة لك. التطبيق مستقل: لا يرتبط بأي جهة حكومية ولا يمنح أي شهادة.",
+  "s": [
+   [
+    "لا حساب ولا بيانات شخصية مطلوبة",
+    [
+     "لا تحتاج إلى إنشاء حساب. لا يطلب التطبيق اسمك ولا بريدك الإلكتروني ولا رقم هاتفك ولا أي وثيقة هوية."
+    ]
+   ],
+   [
+    "تقدّمك يبقى على هاتفك",
+    [
+     "تُحفَظ إجاباتك ونتائجك وإعداداتك على جهازك فقط، ولا تُرسَل إلى خوادمنا. وتُحذف عند إلغاء تثبيت التطبيق أو عند استخدام «إعادة الضبط» في الإعدادات."
+    ]
+   ],
+   [
+    "تنزيل الأسئلة",
+    [
+     "عند التشغيل الأول، ثم مرة في الأسبوع تقريبًا، ينزّل التطبيق الأسئلة من خادمنا (تستضيفه Supabase داخل الاتحاد الأوروبي). وكما في أي اتصال بالإنترنت، تتم معالجة عنوان IP الخاص بك. لا نحتفظ إلا ببصمة مشفّرة منه لمدة ساعتين على الأكثر، فقط لمنع إساءة الاستخدام. لا تُرسَل أي بيانات أخرى. قد يحتفظ مزوّد الاستضافة بعنوان IP بضعة أيام في سجلاته التقنية الأمنية."
+    ]
+   ],
+   [
+    "الإعلانات (Google AdMob)",
+    [
+     "التطبيق مجاني بفضل إعلانات تعرضها Google AdMob. قد تستخدم Google معرّف الإعلانات في جهازك وعنوان IP ومعلومات تقنية لعرض الإعلانات وقياسها ومكافحة الاحتيال.",
+     "في المنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا نطلب موافقتك عند التشغيل الأول (نموذج Google). يمكنك تغيير اختيارك في أي وقت من الإعدادات > خيارات خصوصية الإعلانات. بدون موافقة تكون الإعلانات غير مخصّصة.",
+     "سياسة Google: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>"
+    ]
+   ],
+   [
+    "الإحصاءات وتقارير الأعطال (Firebase)",
+    [
+     "نستخدم Firebase Analytics (إحصاءات استخدام مثل الشاشات المفتوحة، مرتبطة بمعرّف عشوائي للتثبيت) وFirebase Crashlytics (تقارير تقنية عند تعطّل التطبيق) لتحسين التطبيق. لا تتضمن هذه البيانات اسمك ولا إجاباتك."
+    ]
+   ],
+   [
+    "ما لا نفعله",
+    [
+     "لا نبيع أي بيانات.",
+     "لا نصل إلى جهات الاتصال أو الصور أو الملفات أو موقعك.",
+     "تستخدم القراءة بصوت عالٍ محرّك تحويل النص إلى كلام في هاتفك، على الجهاز نفسه."
+    ]
+   ],
+   [
+    "الأطفال",
+    [
+     "التطبيق موجّه إلى البالغين الذين يستعدون لامتحان الجنسية الفنلندية (kansalaisuuskoe)، وليس موجّهًا للأطفال دون 13 عامًا."
+    ]
+   ],
+   [
+    "حقوقك",
+    [
+     "وفقًا للائحة العامة لحماية البيانات (RGPD) يمكنك طلب الاطلاع على بياناتك أو تصحيحها أو حذفها والاعتراض على معالجتها. وبما أننا لا نحتفظ بأي بيانات شخصية مرتبطة بهويتك، فإن معظم البيانات موجودة على جهازك ويمكنك حذفها. بالنسبة إلى البيانات التي تعالجها Google، استخدم إعدادات حسابك في Google أو إعدادات جهازك (الإعدادات > Google > الإعلانات). ويمكنك أيضًا مراسلة هيئة حماية البيانات في بلدك، مثل Tietosuojavaltuutetun toimisto (<a href=\"https://tietosuoja.fi\">tietosuoja.fi</a>)."
+    ]
+   ],
+   [
+    "التواصل",
+    [
+     "لأي سؤال، راسل عنوان البريد الإلكتروني للمطوّر المذكور في صفحة التطبيق على Google Play."
+    ]
+   ],
+   [
+    "التعديلات",
+    [
+     "قد نحدّث هذه الصفحة. يظهر تاريخ التحديث في الأعلى."
+    ]
+   ]
+  ]
+ },
+ "so": {
+  "name": "Soomaali",
+  "title": "Siyaasadda asturnaanta",
+  "updated": "La cusboonaysiiyay",
+  "intro": "Boggan wuxuu sharxayaa xogta uu isticmaalo barnaamijka Android ee “Kansalaisuuskoe Harjoitus” (daabacaha: FDDev), sababta loo isticmaalo, iyo doorashooyinka aad leedahay. Barnaamijku waa madax-bannaan: kuma xirna hay'ad dowladeed, mana bixiyo wax shahaado ah.",
+  "s": [
+   [
+    "Akoon looma baahna, xog shakhsi ah lagama codsado",
+    [
+     "Uma baahnid inaad akoon samaysato. Barnaamijku weligii kuma weydiiyo magacaaga, cinwaanka iimaylkaaga, lambarka taleefankaaga ama dukumenti aqoonsi."
+    ]
+   ],
+   [
+    "Horumarkaagu wuxuu ku jiraa taleefankaaga",
+    [
+     "Jawaabahaaga, dhibcahaaga iyo dejintaada waxaa lagu kaydiyaa qalabkaaga oo keliya. Looma diro server-yadayada. Waa la tirtiraa marka aad barnaamijka ka saarto ama aad isticmaasho “Tirtir horumarkayga” ee ku jira Dejinta."
+    ]
+   ],
+   [
+    "Soo dejinta su'aalaha",
+    [
+     "Marka ugu horreysa ee la furo, kadibna qiyaastii hal mar toddobaadkiiba, barnaamijku wuxuu su'aalaha ka soo dejiyaa server-keenna (oo ay martigeliso Supabase, gudaha Midowga Yurub). Sida xiriir kasta oo internet ah, cinwaanka IP-gaaga waa la farsameeyaa. Waxaan kaliya kaydinnaa raad qarsoon (hash) oo laga sameeyay, ugu badnaan laba saacadood, kaliya si looga hortago xadgudubka. Xog kale lama diro. Shirkadda martigelisa server-ka ayaa laga yaabaa inay cinwaanka IP-ga dhowr maalmood ku kaydiso diiwaannadeeda farsamo ee amniga."
+    ]
+   ],
+   [
+    "Xayaysiis (Google AdMob)",
+    [
+     "Barnaamijku waa bilaash, waxaana suurtogeliya xayaysiisyada Google AdMob. Google waxay isticmaali kartaa aqoonsiga xayaysiiska ee qalabkaaga, cinwaanka IP-gaaga iyo macluumaad farsamo si ay u muujiso xayaysiisyada, u cabbirto saameyntooda, ugana hortagto khiyaanada.",
+     "Gudaha Aagga Dhaqaalaha Yurub, Boqortooyada Midowday iyo Swiiserlaand, waxaan ku weydiinnaa oggolaanshahaaga marka ugu horreysa ee la furo (foomka Google). Waad beddeli kartaa doorashadaada wakhti kasta adigoo gelaya Dejinta > Doorashooyinka asturnaanta xayaysiiska. Haddii aadan oggolaan, xayaysiisyada laguma habeeyo adiga.",
+     "Siyaasadda Google: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>"
+    ]
+   ],
+   [
+    "Tirakoob iyo warbixinnada burburka (Firebase)",
+    [
+     "Waxaan isticmaalnaa Firebase Analytics (tirakoobka isticmaalka, tusaale ahaan shaashadaha la furay, oo ku xiran aqoonsi aan kala sooc lahayn oo rakibidda gaar u ah) iyo Firebase Crashlytics (warbixinno farsamo marka barnaamijku burburo) si aan u hagaajinno barnaamijka. Xogtani kuma jiraan magacaaga iyo jawaabahaaga midkoodna."
+    ]
+   ],
+   [
+    "Waxyaabaha aannaan samayn",
+    [
+     "Ma iibinno wax xog ah.",
+     "Ma gali karno xiriirradaada, sawirradaada, faylashaada ama goobta aad joogto.",
+     "Akhrinta codka dheer waxay isticmaashaa nidaamka hadalka ee taleefankaaga, qalabka laftiisa."
+    ]
+   ],
+   [
+    "Carruurta",
+    [
+     "Barnaamijku wuxuu u socdaa dadka waaweyn ee u diyaargaroobaya imtixaanka dhalashada Finland (kansalaisuuskoe). Looguma talagelin carruurta ka yar 13 sano."
+    ]
+   ],
+   [
+    "Xuquuqdaada",
+    [
+     "Sida uu dhigayo GDPR (xeerka Midowga Yurub ee ilaalinta xogta), waxaad codsan kartaa inaad aragto, saxdo ama tirtirto xogta adiga kugu saabsan, waadna diidi kartaa in la farsameeyo. Maadaama aannaan kaydin xog shakhsi ah oo ku xiran aqoonsigaaga, xogta badankeedu waxay ku jirtaa qalabkaaga, halkaas oo aad ka tirtiri karto. Xogta ay Google farsamayso, isticmaal dejinta akoonkaaga Google ama qalabkaaga (Dejinta > Google > Xayaysiis). Waxaad sidoo kale la xiriiri kartaa hay'adda ilaalinta xogta ee waddankaaga, tusaale ahaan Tietosuojavaltuutetun toimisto (<a href=\"https://tietosuoja.fi\">tietosuoja.fi</a>)."
+    ]
+   ],
+   [
+    "La xiriir",
+    [
+     "Su'aal kasta, u qor cinwaanka iimaylka horumariyaha ee ku qoran bogga barnaamijka ee Google Play."
+    ]
+   ],
+   [
+    "Isbeddellada",
+    [
+     "Waxaa laga yaabaa inaan cusboonaysiinno boggan. Taariikhda cusboonaysiinta waxay ku qoran tahay xagga sare."
+    ]
+   ]
+  ]
+ },
+ "uk": {
+  "name": "Українська",
+  "title": "Політика конфіденційності",
+  "updated": "Оновлено",
+  "intro": "Ця сторінка пояснює, які дані використовує Android-застосунок «Kansalaisuuskoe Harjoitus» (видавець: FDDev), навіщо і який у вас є вибір. Застосунок незалежний: він не пов’язаний з жодним державним органом і не видає жодних сертифікатів.",
+  "s": [
+   [
+    "Без облікового запису та без особистих даних",
+    [
+     "Створювати обліковий запис не потрібно. Застосунок ніколи не запитує ваше ім’я, адресу електронної пошти, номер телефону чи документ, що посвідчує особу."
+    ]
+   ],
+   [
+    "Ваш прогрес залишається на вашому телефоні",
+    [
+     "Ваші відповіді, результати та налаштування зберігаються лише на вашому пристрої. Вони не надсилаються на наші сервери і видаляються, якщо ви видалите застосунок або скористаєтеся функцією «Стерти мій прогрес» в налаштуваннях."
+    ]
+   ],
+   [
+    "Завантаження запитань",
+    [
+     "Під час першого запуску, а потім приблизно раз на тиждень застосунок завантажує запитання з нашого сервера (розміщеного Supabase в Європейському Союзі). Як і під час будь-якого з’єднання з інтернетом, обробляється ваша IP-адреса. Ми зберігаємо лише її зашифрований відбиток (хеш) щонайбільше дві години і лише для запобігання зловживанням. Жодні інші дані не надсилаються. Наш хостинг-провайдер може зберігати IP-адресу кілька днів у технічних журналах безпеки."
+    ]
+   ],
+   [
+    "Реклама (Google AdMob)",
+    [
+     "Застосунок безкоштовний завдяки рекламі Google AdMob. Google може використовувати рекламний ідентифікатор вашого пристрою, вашу IP-адресу та технічну інформацію, щоб показувати рекламу, вимірювати її ефективність і протидіяти шахрайству.",
+     "У Європейській економічній зоні, Великій Британії та Швейцарії під час першого запуску ми просимо вашої згоди (форма Google). Ви можете будь-коли змінити свій вибір у меню Налаштування > Параметри конфіденційності реклами. Без згоди реклама не персоналізується.",
+     "Політика Google: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>"
+    ]
+   ],
+   [
+    "Статистика та звіти про збої (Firebase)",
+    [
+     "Ми використовуємо Firebase Analytics (статистика використання, наприклад відкриті екрани, пов’язана з випадковим ідентифікатором встановлення) і Firebase Crashlytics (технічні звіти в разі збою застосунку), щоб покращувати застосунок. Ці дані не містять ні вашого імені, ні ваших відповідей."
+    ]
+   ],
+   [
+    "Чого ми не робимо",
+    [
+     "Ми не продаємо жодних даних.",
+     "Ми не маємо доступу до ваших контактів, фото, файлів чи місцезнаходження.",
+     "Читання вголос використовує синтезатор мовлення вашого телефона безпосередньо на пристрої."
+    ]
+   ],
+   [
+    "Діти",
+    [
+     "Застосунок призначений для дорослих, які готуються до фінського іспиту на громадянство (kansalaisuuskoe). Він не призначений для дітей віком до 13 років."
+    ]
+   ],
+   [
+    "Ваші права",
+    [
+     "Відповідно до GDPR ви можете вимагати доступу до своїх даних, їх виправлення чи видалення, а також заперечити проти їх обробки. Оскільки ми не зберігаємо персональних даних, пов’язаних з вашою особою, більшість даних зберігається на вашому пристрої, де ви можете їх видалити. Щодо даних, які обробляє Google, скористайтеся налаштуваннями свого облікового запису Google або пристрою (Налаштування > Google > Реклама). Ви також можете звернутися до органу із захисту даних вашої країни, наприклад: Tietosuojavaltuutetun toimisto (<a href=\"https://tietosuoja.fi\">tietosuoja.fi</a>)."
+    ]
+   ],
+   [
+    "Контакти",
+    [
+     "З будь-яких питань пишіть на адресу електронної пошти розробника, зазначену на сторінці застосунку в Google Play."
+    ]
+   ],
+   [
+    "Зміни",
+    [
+     "Ми можемо оновлювати цю сторінку. Дату оновлення вказано вгорі."
+    ]
+   ]
+  ]
+ },
+ "fa": {
+  "name": "فارسی",
+  "dir": "rtl",
+  "title": "سیاست حفظ حریم خصوصی",
+  "updated": "تاریخ به‌روزرسانی",
+  "intro": "این صفحه توضیح می‌دهد که برنامهٔ اندرویدی «Kansalaisuuskoe Harjoitus» (ناشر: FDDev) از چه داده‌هایی استفاده می‌کند، به چه دلیل، و چه انتخاب‌هایی دارید. این برنامه مستقل است: به هیچ نهاد دولتی وابسته نیست و هیچ گواهی‌ای صادر نمی‌کند.",
+  "s": [
+   [
+    "بدون حساب کاربری، بدون درخواست اطلاعات شخصی",
+    [
+     "لازم نیست حساب کاربری بسازید. برنامه هرگز نام، نشانی ایمیل، شماره تلفن یا مدرک شناسایی شما را درخواست نمی‌کند."
+    ]
+   ],
+   [
+    "پیشرفت شما روی گوشی‌تان می‌ماند",
+    [
+     "پاسخ‌ها، امتیازها و تنظیمات شما فقط روی دستگاه‌تان ذخیره می‌شوند و به سرورهای ما فرستاده نمی‌شوند. با حذف برنامه یا استفاده از «پاک کردن پیشرفت من» در تنظیمات پاک می‌شوند."
+    ]
+   ],
+   [
+    "دانلود پرسش‌ها",
+    [
+     "در نخستین اجرا و پس از آن تقریباً هفته‌ای یک بار، برنامه پرسش‌ها را از سرور ما (میزبانی‌شده توسط Supabase در اتحادیهٔ اروپا) دانلود می‌کند. مانند هر اتصال اینترنتی، نشانی IP شما پردازش می‌شود. ما فقط اثر انگشت رمزنگاری‌شدهٔ (هش‌شدهٔ) آن را حداکثر دو ساعت و تنها برای جلوگیری از سوءاستفاده نگه می‌داریم. هیچ دادهٔ دیگری ارسال نمی‌شود. شرکت میزبانی ما ممکن است نشانی IP را چند روز در گزارش‌های فنی امنیتی خود نگه دارد."
+    ]
+   ],
+   [
+    "تبلیغات (Google AdMob)",
+    [
+     "این برنامه به لطف تبلیغاتی که Google AdMob نمایش می‌دهد رایگان است. Google ممکن است از شناسهٔ تبلیغاتی دستگاه، نشانی IP و اطلاعات فنی شما برای نمایش تبلیغات، سنجش اثر آن‌ها و مقابله با تقلب استفاده کند.",
+     "در منطقهٔ اقتصادی اروپا، بریتانیا و سوئیس، در نخستین اجرا رضایت شما را درخواست می‌کنیم (فرم Google). هر زمان بخواهید می‌توانید انتخاب خود را در تنظیمات > گزینه‌های حریم خصوصی تبلیغات تغییر دهید. بدون رضایت شما، تبلیغات شخصی‌سازی نمی‌شوند.",
+     "سیاست Google: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>"
+    ]
+   ],
+   [
+    "آمار و گزارش‌های خرابی (Firebase)",
+    [
+     "برای بهبود برنامه از Firebase Analytics (آمار استفاده، مثلاً صفحه‌های بازشده، مرتبط با یک شناسهٔ تصادفی نصب) و Firebase Crashlytics (گزارش‌های فنی هنگام از کار افتادن برنامه) استفاده می‌کنیم. این داده‌ها نه نام شما را در بر دارند و نه پاسخ‌هایتان را."
+    ]
+   ],
+   [
+    "کارهایی که انجام نمی‌دهیم",
+    [
+     "ما هیچ داده‌ای نمی‌فروشیم.",
+     "ما به مخاطبان، عکس‌ها، فایل‌ها یا موقعیت مکانی شما دسترسی نداریم.",
+     "خواندن با صدای بلند از موتور تبدیل متن به گفتارِ خود گوشی شما و روی همان دستگاه استفاده می‌کند."
+    ]
+   ],
+   [
+    "کودکان",
+    [
+     "این برنامه برای بزرگسالانی است که برای آزمون شهروندی فنلاند (kansalaisuuskoe) آماده می‌شوند و برای کودکان زیر ۱۳ سال در نظر گرفته نشده است."
+    ]
+   ],
+   [
+    "حقوق شما",
+    [
+     "بر اساس مقررات عمومی حفاظت از داده‌ها (GDPR) می‌توانید درخواست دسترسی، اصلاح یا حذف داده‌های مربوط به خود را بدهید و با پردازش آن‌ها مخالفت کنید. از آنجا که ما هیچ دادهٔ شخصیِ مرتبط با هویت شما نگه نمی‌داریم، بیشتر داده‌ها روی دستگاه شما هستند و می‌توانید آن‌ها را همان‌جا پاک کنید. برای داده‌هایی که Google پردازش می‌کند، از تنظیمات حساب Google یا دستگاه خود استفاده کنید (تنظیمات > Google > تبلیغات). همچنین می‌توانید با مرجع حفاظت از داده‌های کشور خود تماس بگیرید، برای مثال Tietosuojavaltuutetun toimisto (<a href=\"https://tietosuoja.fi\">tietosuoja.fi</a>)."
+    ]
+   ],
+   [
+    "تماس",
+    [
+     "برای هر پرسشی، به نشانی ایمیل توسعه‌دهنده که در صفحهٔ برنامه در Google Play آمده است بنویسید."
+    ]
+   ],
+   [
+    "تغییرات",
+    [
+     "ممکن است این صفحه را به‌روزرسانی کنیم. تاریخ به‌روزرسانی در بالای صفحه آمده است."
+    ]
+   ]
+  ]
+ },
+ "tr": {
+  "name": "Türkçe",
+  "title": "Gizlilik politikası",
+  "updated": "Güncellenme tarihi",
+  "intro": "Bu sayfa, “Kansalaisuuskoe Harjoitus” Android uygulamasının (yayıncı: FDDev) hangi verileri neden kullandığını ve seçeneklerinizi açıklar. Uygulama bağımsızdır: hiçbir resmî kurumla bağlantısı yoktur ve belge vermez.",
+  "s": [
+   [
+    "Hesap yok, kişisel bilgi istenmez",
+    [
+     "Hesap oluşturmanız gerekmez. Uygulama adınızı, e-posta adresinizi, telefon numaranızı veya kimlik belgenizi istemez."
+    ]
+   ],
+   [
+    "İlerlemeniz telefonunuzda kalır",
+    [
+     "Cevaplarınız, puanlarınız ve ayarlarınız yalnızca cihazınızda saklanır. Sunucularımıza gönderilmez. Uygulamayı kaldırdığınızda veya Ayarlar'da “Sıfırla”yı kullandığınızda silinir."
+    ]
+   ],
+   [
+    "Soruların indirilmesi",
+    [
+     "İlk açılışta ve sonra yaklaşık haftada bir, uygulama soruları sunucumuzdan (Avrupa Birliği'nde Supabase tarafından barındırılır) indirir. Her internet bağlantısında olduğu gibi IP adresiniz işlenir. Bunun yalnızca şifrelenmiş bir özetini (hash) en fazla iki saat, sadece kötüye kullanımı önlemek için saklarız. Başka hiçbir veri gönderilmez. Barındırma sağlayıcımız IP adresini güvenlik amaçlı teknik kayıtlarında birkaç gün saklayabilir."
+    ]
+   ],
+   [
+    "Reklamlar (Google AdMob)",
+    [
+     "Uygulama, Google AdMob reklamları sayesinde ücretsizdir. Google, reklam göstermek, ölçmek ve dolandırıcılıkla mücadele etmek için cihazınızın reklam kimliğini, IP adresinizi ve teknik bilgileri kullanabilir.",
+     "Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de ilk açılışta onayınızı isteriz (Google formu). Seçiminizi istediğiniz zaman Ayarlar > Reklam gizliliği seçenekleri bölümünden değiştirebilirsiniz. Onay vermezseniz reklamlar kişiselleştirilmez.",
+     "Google politikası: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>"
+    ]
+   ],
+   [
+    "İstatistikler ve çökme raporları (Firebase)",
+    [
+     "Uygulamayı geliştirmek için Firebase Analytics (açılan ekranlar gibi, rastgele bir kurulum kimliğine bağlı kullanım istatistikleri) ve Firebase Crashlytics (uygulama çöktüğünde teknik raporlar) kullanıyoruz. Bu veriler adınızı veya cevaplarınızı içermez."
+    ]
+   ],
+   [
+    "Yapmadıklarımız",
+    [
+     "Hiçbir veri satmayız.",
+     "Kişilerinize, fotoğraflarınıza, dosyalarınıza veya konumunuza erişmeyiz.",
+     "Sesli okuma, telefonunuzun kendi metin okuma motorunu cihaz üzerinde kullanır."
+    ]
+   ],
+   [
+    "Çocuklar",
+    [
+     "Uygulama, Finlandiya vatandaşlık (kansalaisuuskoe) sınavına hazırlanan yetişkinler içindir. 13 yaşın altındaki çocuklara yönelik değildir."
+    ]
+   ],
+   [
+    "Haklarınız",
+    [
+     "GDPR kapsamında verilerinize erişim, düzeltme veya silme talep edebilir ve işlenmesine itiraz edebilirsiniz. Kimliğinize bağlı kişisel veri saklamadığımız için verilerin çoğu cihazınızdadır ve oradan silebilirsiniz. Google'ın işlediği veriler için Google hesabınızın veya cihazınızın ayarlarını kullanın (Ayarlar > Google > Reklamlar). Ülkenizdeki veri koruma kurumuna da başvurabilirsiniz, örneğin Tietosuojavaltuutetun toimisto (<a href=\"https://tietosuoja.fi\">tietosuoja.fi</a>)."
+    ]
+   ],
+   [
+    "İletişim",
+    [
+     "Her türlü soru için uygulamanın Google Play sayfasında belirtilen geliştirici e-posta adresine yazın."
+    ]
+   ],
+   [
+    "Değişiklikler",
+    [
+     "Bu sayfayı güncelleyebiliriz. Güncelleme tarihi en üstte yer alır."
+    ]
+   ]
+  ]
+ },
+ "zh": {
+  "name": "中文",
+  "title": "隐私政策",
+  "updated": "更新日期",
+  "intro": "本页面说明 Android 应用「Kansalaisuuskoe Harjoitus」（发布者：FDDev）使用哪些数据、用途以及您的选择。本应用为独立应用，与任何政府部门无关，也不颁发任何证明。",
+  "s": [
+   [
+    "无需账户，不收集个人信息",
+    [
+     "您无需创建账户。本应用不会要求您提供姓名、电子邮箱、电话号码或身份证件。"
+    ]
+   ],
+   [
+    "您的进度保存在手机上",
+    [
+     "您的答案、成绩和设置仅保存在您的设备上，不会发送到我们的服务器。卸载应用或在设置中使用「重置」后即被删除。"
+    ]
+   ],
+   [
+    "下载题目",
+    [
+     "首次启动时以及之后大约每周一次，应用会从我们的服务器（由 Supabase 托管在欧盟境内）下载题目。与任何互联网连接一样，您的 IP 地址会被处理。我们只保留其加密哈希值，最长两小时，仅用于防止滥用。不会发送任何其他数据。我们的托管服务商可能会在其安全技术日志中保留 IP 地址数天。"
+    ]
+   ],
+   [
+    "广告（Google AdMob）",
+    [
+     "本应用依靠 Google AdMob 广告免费提供。Google 可能使用设备的广告标识符、您的 IP 地址和技术信息来展示和衡量广告并防范欺诈。",
+     "在欧洲经济区、英国和瑞士，我们会在首次启动时征求您的同意（Google 表单）。您可以随时在「设置 > 广告隐私选项」中更改选择。未同意时，广告不会个性化。",
+     "Google 隐私政策：<a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>"
+    ]
+   ],
+   [
+    "统计与崩溃报告（Firebase）",
+    [
+     "我们使用 Firebase Analytics（使用统计，例如打开的页面，与随机安装标识符关联）和 Firebase Crashlytics（应用崩溃时的技术报告）来改进应用。这些数据不包含您的姓名或答案。"
+    ]
+   ],
+   [
+    "我们不会做的事",
+    [
+     "我们不出售任何数据。",
+     "我们无法访问您的联系人、照片、文件或位置。",
+     "朗读功能使用手机自带的语音合成引擎，在设备上完成。"
+    ]
+   ],
+   [
+    "儿童",
+    [
+     "本应用面向准备 kansalaisuuskoe（芬兰入籍） 考试的成年人，不面向 13 岁以下儿童。"
+    ]
+   ],
+   [
+    "您的权利",
+    [
+     "根据《通用数据保护条例》（GDPR），您可以要求访问、更正或删除您的数据，并反对其处理。由于我们不保存与您身份相关的个人数据，大部分数据都在您的设备上，您可以自行删除。对于 Google 处理的数据，请使用您的 Google 账户或设备设置（设置 > Google > 广告）。您也可以联系您所在国家的数据保护机构，例如 Tietosuojavaltuutetun toimisto (<a href=\"https://tietosuoja.fi\">tietosuoja.fi</a>)。"
+    ]
+   ],
+   [
+    "联系我们",
+    [
+     "如有任何问题，请发送邮件至本应用 Google Play 页面上显示的开发者电子邮箱。"
+    ]
+   ],
+   [
+    "变更",
+    [
+     "我们可能会更新本页面，更新日期显示在顶部。"
+    ]
+   ]
+  ]
+ }
+};
+const ORDER = ["fi","sv","en","ru","et","ar","so","uk","fa","tr","zh"];
+function pick() {
+  const h = location.hash.slice(1);
+  if (T[h]) return h;
+  for (const l of navigator.languages || [navigator.language || "fi"]) { const k = l.toLowerCase().slice(0, 2); if (T[k]) return k; }
+  return "fi";
+}
+function render(lang) {
+  const t = T[lang];
+  document.documentElement.lang = lang === "zh" ? "zh-CN" : lang;
+  document.documentElement.dir = t.dir || "ltr";
+  document.title = "Kansalaisuuskoe Harjoitus – " + t.title;
+  document.getElementById("langs").innerHTML = ORDER.map((k) => `<button type="button" lang="${k}" aria-pressed="${k === lang}" data-l="${k}">${T[k].name}</button>`).join("");
+  document.getElementById("policy").innerHTML =
+    `<h1>Kansalaisuuskoe Harjoitus : ${t.title}</h1><p class="date">${t.updated} ${UPDATED}</p><p>${t.intro}</p>` +
+    t.s.map(([h, ps]) => `<h2>${h}</h2>` + (ps.length > 1 && h === t.s[5][0] ? `<ul>${ps.map((p) => `<li>${p}</li>`).join("")}</ul>` : ps.map((p) => `<p>${p}</p>`).join(""))).join("");
+  document.getElementById("foot").textContent = "FDDev · Kansalaisuuskoe Harjoitus (Android)";
+}
+document.getElementById("langs").addEventListener("click", (e) => { const l = e.target.dataset.l; if (l) { history.replaceState(null, "", "#" + l); render(l); } });
+window.addEventListener("hashchange", () => render(pick()));
+render(pick());
+</script>
+<noscript><p style="max-width:720px;margin:0 auto;padding:16px">Enable JavaScript to read the privacy policy.</p></noscript>
+</body>
+</html>
